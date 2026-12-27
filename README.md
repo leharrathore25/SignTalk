@@ -1,6 +1,6 @@
 # SignTalk
 
-Real-time recognition of Indian Sign Language signs from webcam video. Built as a team capstone project at NMIMS under the supervision of Dr. Vaishali Kulkarni. This repository is a fork of [reubenjrouse/indian-sign-language-translation](https://github.com/reubenjrouse/indian-sign-language-translation), where my teammate Reuben Rouse and I built the project together.
+Real-time recognition of Indian Sign Language signs from webcam video. My capstone project at NMIMS (team of two), supervised by Dr. Vaishali Kulkarni. This repository is forked from the team repository, [reubenjrouse/indian-sign-language-translation](https://github.com/reubenjrouse/indian-sign-language-translation).
 
 ## How it works
 
